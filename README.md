@@ -7,11 +7,17 @@
 
 java -version:
 
-    <<^^>>
+    openjdk version "25.0.2" 2026-01-20 LTS
+    OpenJDK Runtime Environment Temurin-25.0.2+10 (build 25.0.2+10-LTS)
+    OpenJDK 64-Bit Server VM Temurin-25.0.2+10 (build 25.0.2+10-LTS, mixed mode, sharing)
 
 mvn -version:
 
-    <<^^>>
+    Apache Maven 3.9.9 (8e8579a9e76f7d015ee5ec7bfcdc97d260186937)
+    Maven home: /Users/tselmuunzaya/tools/apache-maven-3.9.9
+    Java version: 25.0.2, vendor: Eclipse Adoptium, runtime: /Library/Java/JavaVirtualMachines/temurin-25.jdk/Contents/Home
+    Default locale: en_MN, platform encoding: UTF-8
+    OS name: "mac os x", version: "26.5.2", arch: "aarch64", family: "mac"
 
 ## Эхний хэмжилт (Starter, src/main ба тест өөрчлөгдөөгүй)
 
