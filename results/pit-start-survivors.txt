@@ -1,0 +1,46 @@
+20 letterGrade | changed conditional boundary
+20 letterGrade | changed conditional boundary
+23 letterGrade | changed conditional boundary
+23 letterGrade | removed conditional - replaced comparison check with false
+23 letterGrade | removed conditional - replaced comparison check with true
+23 letterGrade | replaced return value with "" for mn/edu/must/sqat/ScholarshipCalculator::letterGrade
+24 letterGrade | changed conditional boundary
+24 letterGrade | removed conditional - replaced comparison check with false
+24 letterGrade | removed conditional - replaced comparison check with true
+24 letterGrade | replaced return value with "" for mn/edu/must/sqat/ScholarshipCalculator::letterGrade
+25 letterGrade | changed conditional boundary
+25 letterGrade | removed conditional - replaced comparison check with false
+25 letterGrade | removed conditional - replaced comparison check with true
+25 letterGrade | replaced return value with "" for mn/edu/must/sqat/ScholarshipCalculator::letterGrade
+26 letterGrade | changed conditional boundary
+26 letterGrade | removed conditional - replaced comparison check with false
+26 letterGrade | removed conditional - replaced comparison check with true
+26 letterGrade | replaced return value with "" for mn/edu/must/sqat/ScholarshipCalculator::letterGrade
+27 letterGrade | replaced return value with "" for mn/edu/must/sqat/ScholarshipCalculator::letterGrade
+36 gpa | Changed switch default to be first case
+38 gpa | Replaced double addition with subtraction
+40 gpa | Replaced double addition with subtraction
+44 gpa | replaced double return with 0.0d for mn/edu/must/sqat/ScholarshipCalculator::gpa
+48 scholarship | changed conditional boundary
+48 scholarship | changed conditional boundary
+48 scholarship | removed conditional - replaced comparison check with true
+51 scholarship | removed conditional - replaced equality check with false
+51 scholarship | removed conditional - replaced equality check with true
+52 scholarship | changed conditional boundary
+52 scholarship | changed conditional boundary
+52 scholarship | removed conditional - replaced comparison check with false
+52 scholarship | removed conditional - replaced comparison check with false
+52 scholarship | removed conditional - replaced comparison check with true
+52 scholarship | removed conditional - replaced comparison check with true
+52 scholarship | replaced int return with 0 for mn/edu/must/sqat/ScholarshipCalculator::scholarship
+53 scholarship | changed conditional boundary
+53 scholarship | changed conditional boundary
+53 scholarship | removed conditional - replaced comparison check with false
+53 scholarship | removed conditional - replaced comparison check with false
+53 scholarship | removed conditional - replaced comparison check with true
+53 scholarship | removed conditional - replaced comparison check with true
+53 scholarship | replaced int return with 0 for mn/edu/must/sqat/ScholarshipCalculator::scholarship
+54 scholarship | changed conditional boundary
+54 scholarship | removed conditional - replaced comparison check with false
+54 scholarship | removed conditional - replaced comparison check with true
+54 scholarship | replaced int return with 0 for mn/edu/must/sqat/ScholarshipCalculator::scholarship
